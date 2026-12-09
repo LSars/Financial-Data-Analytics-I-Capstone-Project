@@ -1,0 +1,19 @@
+{
+  "counties": 3143,
+  "puerto_rico_left_out": 78,
+  "rent_zillow": 1400,
+  "rent_estimated": 1743,
+  "crime_measured": 2477,
+  "crime_estimated": 666,
+  "crime_low_coverage": 294,
+  "employment_estimated": 3,
+  "col_state_rpp": 1958,
+  "rent_loo_counties": 1400,
+  "rent_loo_median_abs_err_pct": 12.5,
+  "rent_loo_median_err_pct": 3.1,
+  "rent_loo_within_15pct": 58.0,
+  "crime_violent_loo_counties": 2470,
+  "crime_violent_loo_median_abs_err_pct": 41.8,
+  "crime_property_loo_counties": 2476,
+  "crime_property_loo_median_abs_err_pct": 41.1
+}
